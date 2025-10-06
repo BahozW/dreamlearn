@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #000052;
+  --color-brand-dark: #06294d;
+  --color-brand-light: #0a447a;
+}
+
+:root {
+  color-scheme: light;
+}
+body {
+  @apply bg-white text-black;
+}
+
+.app-shell {
+  @apply min-h-screen bg-white text-black;
+}
+.container-padded {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.card {
+  @apply rounded-2xl shadow-sm border border-gray-200 p-4 transition;
+}
+.badge {
+  @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium bg-gray-100 text-gray-700;
+}
+.input {
+  @apply rounded-xl border border-gray-300 bg-white px-3 py-2 outline-none focus:ring focus:ring-brand/30;
+}
+
+.html {
+  scrollbar-gutter: stable;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
